@@ -3,6 +3,16 @@
 * Hunger Full (White Outline): \uEFF4 
 
 NOTE: The above are compatible with VanillaTweaks hunger visualizer & have a white outline
+* \uE100 Empty Armor 
+### Leather Armor
+* \uE101 Leather Armor (Left) 
+* \uE102 Leather Armor (Center) 
+* \uE103 Leather Armor (Right) 
+### Iron Armor
+* \uE104 Iron Armor (Left) 
+* \uE105 Iron Armor (Center)  
+* \uE106 Iron Armor (Right) 
+
 
 ## Status Effects
 * Absorption: \uE000 
