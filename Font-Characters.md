@@ -1,3 +1,9 @@
+## Icons
+* Hunger Half (White Outline): \uEFF3 
+* Hunger Full (White Outline): \uEFF4 
+
+NOTE: The above are compatible with VanillaTweaks hunger visualizer & have a white outline
+
 ## Status Effects
 * Absorption: \uE000 
 * Bad Omen: \uE001 
