@@ -1,8 +1,11 @@
+
+
 ## Icons
 * Hunger Half (White Outline): \uEFF3 
 * Hunger Full (White Outline): \uEFF4 
 
 NOTE: The above are compatible with VanillaTweaks hunger visualizer & have a white outline
+The below are shifted so they match the armor HUD when placed on actionbar.
 * \uE100 Empty Armor 
 ### Leather Armor
 * \uE101 Leather Armor (Left) 
@@ -49,3 +52,6 @@ NOTE: The above are compatible with VanillaTweaks hunger visualizer & have a whi
 * Wither: \uE001F 
 ## Negative Spaces
 See [here](https://github.com/AmberWat/NegativeSpaceFont) for documentation on AmberWat's Negative Space Font
+## Misc
+### Pictures
+TheGaming_Oliver killing dogs: 
