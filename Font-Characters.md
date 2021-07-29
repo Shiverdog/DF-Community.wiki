@@ -54,4 +54,4 @@ The below are shifted so they match the armor HUD when placed on actionbar.
 See [here](https://github.com/AmberWat/NegativeSpaceFont) for documentation on AmberWat's Negative Space Font
 ## Misc
 ### Pictures
-TheGaming_Oliver killing dogs: 
+TheGaming_Oliver killing dogs: 
