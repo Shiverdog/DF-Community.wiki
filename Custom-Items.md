@@ -5,7 +5,7 @@ Custom Items in this resource pack use CustomModelData. This is a tag that you c
 |---|---------------------|---------------|-----------------|-----------------|-----------------|-----------------------------|-----------|--------------------------------------|--------------------|
 | 1 | Gold Coin Stack     | Gold Coin     | Silver Coin     | Copper Coin     | Copper Coin     | Counterfeit Silver Coin     | Ruby      | Wrapped Chocolate Jere Coin (Gold)   | Chocolate Jerecoin |
 | 2 | Gold Jerecoin Stack | Gold Jerecoin | Silver Jerecoin | Copper Jerecoin | Copper Jerecoin | Counterfeit Silver Jerecoin | Jere Ruby | Wrapped Chocolate Jere Coin (Copper) |                    |
-## FISHING
+## Fishing
 | - | Salmon        | Cooked Salmon         | Pufferfish          | Cod        | Bone          | Dried Kelp | Fishing Rod  |
 |---|---------------|-----------------------|---------------------|------------|---------------|------------|--------------|
 | 1 | Jerefin Trout | Roasted Jerefin Trout | Deflated Pufferfish | Silverfish | Skeleton Fish | Stone Fish | Golden Rod   |
